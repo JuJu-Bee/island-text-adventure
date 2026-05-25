@@ -1,4 +1,3 @@
-# Julia Dusenberry
 # function to display players instructions
 def show_instructions():
     print("Island Bunker Adventure Game \n\n" "You are playing as Amelia Earhart who has crash landed on an island in "
